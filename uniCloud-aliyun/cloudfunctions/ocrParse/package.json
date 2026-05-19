@@ -1,0 +1,7 @@
+{
+  "name": "ocrParse",
+  "version": "1.0.0",
+  "description": "百度OCR商品识别云函数",
+  "main": "index.js",
+  "dependencies": {}
+}

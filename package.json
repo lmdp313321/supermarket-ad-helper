@@ -1,0 +1,14 @@
+{
+  "name": "超市广告助手",
+  "version": "1.0.0",
+  "description": "超市促销广告一键生成工具",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["uni-app"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}

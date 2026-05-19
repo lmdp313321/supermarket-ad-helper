@@ -1,0 +1,18 @@
+{
+  "name": "bugfix-team",
+  "leadAgentId": "723b49a71cc44268851f1ebf64fe5cf1",
+  "workspacePath": "c:/Users/Administrator/CodeBuddy/超市广告助手",
+  "createdAt": "2026-05-13T08:16:41.107Z",
+  "options": {
+    "workspacePath": "c:/Users/Administrator/CodeBuddy/超市广告助手",
+    "isAutoTeam": false
+  },
+  "members": [
+    {
+      "memberId": "team-lead@bugfix-team",
+      "name": "team-lead",
+      "role": "Team Lead - coordinates the team and interacts with the user"
+    }
+  ],
+  "isAutoTeam": false
+}

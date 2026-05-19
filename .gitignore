@@ -1,0 +1,25 @@
+# 构建输出
+unpackage/
+*.apk
+*.aab
+
+# 依赖
+node_modules/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+npm-debug.log*
+
+# 云函数敏感配置（key写代码里的需要留意）
+uniCloud-aliyun/cloudfunctions/ocrParse/index.js
